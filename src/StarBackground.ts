@@ -10,7 +10,7 @@ export class StarBackground {
   private stars: Star[] = [];
   private lastTime = 0;
 
-  private readonly STAR_COUNT = 200;
+  private readonly STAR_COUNT = 400;
   private readonly TWINKLE_SPEED = 0.001; // 👈 slow
 
   constructor(
